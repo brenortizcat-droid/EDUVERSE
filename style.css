@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0a0014;
+  color: white;
+}
+
+.pantalla {
+  display: none;
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+}
+
+.activa {
+  display: block;
+}
+
+button {
+  background: #ff4fa0;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+/* FONDO INICIO */
+.galaxia {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, #ff4fa0 0%, #5a0030 40%, #0a0014 100%);
+  z-index: -1;
+}
+
+/* PERSONAJES */
+.sprites img {
+  width: 100px;
+  margin: 10px;
+}
+
+/* TARJETAS */
+.tarjeta {
+  background: rgba(255,255,255,0.1);
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.oculto {
+  display: none;
+}
+
+/* FONDOS CORRECTOS */
+.nivel-spiderman {
+  background: url("spiderman-bg.jpg") center center / cover no-repeat;
+}
+
+.nivel-futbol {
+  background: url("estadio.jpg") center center / cover no-repeat;
+}
+
+.nivel-zombie {
+  background: url("zombie-bg.jpg") center center / cover no-repeat;
+}
+
+.nivel-carta {
+  background: linear-gradient(#120018, #05000a);
+}
+
+/* SPIDERMAN */
+.barra {
+  width: 90%;
+  height: 12px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  margin: 15px auto;
+}
+
+#progreso-spidey {
+  width: 0%;
+  height: 100%;
+  background: #ff8ad8;
+  border-radius: 10px;
+}
+
+#zona-estrellas {
+  height: 200px;
+  position: relative;
+}
+
+.estrella {
+  position: absolute;
+  left: 40%;
+  top: 30%;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+/* FUTBOL */
+.estadio {
+  position: relative;
+  height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.porteria {
+  width: 200px;
+  height: 100px;
+  border: 5px solid white;
+  border-bottom: 10px solid white;
+}
+
+.balon {
+  position: absolute;
+  bottom: 20px;
+  font-size: 40px;
+  transition: all 0.8s ease;
+}
+
+.celebracion {
+  width: 120px;
+}
+
+/* ZOMBIES */
+.campo-zombie {
+  position: relative;
+  height: 220px;
+}
+
+.edu-run {
+  position: absolute;
+  left: 10px;
+  bottom: 20px;
+  width: 90px;
+}
+
+.zombie {
+  position: absolute;
+  bottom: 20px;
+  font-size: 40px;
+}
+
+.z1 { right: 10px; }
+.z2 { right: 90px; }
+.z3 { right: 170px; }
+
+/* ESTRELLAS */
+.estrellas-img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 15px;
+  margin: 20px auto;
+}
+
+/* CARTA */
+.carta-real img {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 15px;
+}

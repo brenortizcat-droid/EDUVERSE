@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDUVERSE 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- INICIO -->
+  <section id="inicio" class="pantalla activa">
+    <div class="galaxia"></div>
+
+    <h1>🎮 EDUVERSE 🎮</h1>
+    <p><b>Nivel desbloqueado: Edu — 24 años</b></p>
+    <p>📅 08 Agosto 2026</p>
+
+    <div class="sprites">
+      <img src="brenda-pixel.jpg" alt="Brenda">
+      <img src="edu-pixel.jpg" alt="Edu">
+    </div>
+
+    <button onclick="siguiente('spiderman')">▶ Iniciar misión</button>
+  </section>
+
+  <!-- NIVEL 1 SPIDERMAN -->
+  <section id="spiderman" class="pantalla nivel-spiderman">
+    <div class="overlay">
+      <h2>🕷️ Spider-Man Challenge</h2>
+      <p>Atrapa las estrellas antes de que Spider-Man llegue a ellas.</p>
+
+      <div class="barra">
+        <div id="progreso-spidey"></div>
+      </div>
+
+      <div id="zona-estrellas">
+        <div class="estrella" onclick="capturarEstrella(this)">⭐</div>
+      </div>
+
+      <p id="contador-estrellas">⭐ 0 / 5</p>
+
+      <div id="recompensa1" class="oculto tarjeta">
+        <h3>🎉 Nivel completado</h3>
+        <p>💆 <b>Cupón #01 — Tronada de espalda</b></p>
+        <p>⏰ Requiere 30 minutos de anticipación</p>
+        <p>🚔 Sujeto a disponibilidad de la <b>“Policía” Brenda™</b></p>
+
+        <button onclick="siguiente('cristiano')">Continuar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NIVEL 2 FUTBOL -->
+  <section id="cristiano" class="pantalla nivel-futbol">
+    <div class="overlay">
+      <h2>⚽ Penal de Cristiano</h2>
+
+      <div class="estadio">
+        <div class="porteria"></div>
+        <div id="balon" class="balon">⚽</div>
+      </div>
+
+      <button onclick="meterGol()">⚽ Disparar</button>
+
+      <div id="gol" class="oculto pantalla-gol">
+        <h1>GOOOOOOOL</h1>
+        <div class="siiuu">SIIIIUUUUUUUUU 🐐</div>
+
+        <img src="edu-pixel.jpg" class="celebracion" alt="Edu celebrando">
+
+        <p>🏆 <b>Cupón #02 — Noche de juegos juntos</b></p>
+
+        <button onclick="siguiente('zombies')">Continuar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NIVEL 3 ZOMBIES -->
+  <section id="zombies" class="pantalla nivel-zombie">
+    <div class="overlay">
+      <h2>🧟 Zombie Escape</h2>
+      <p>Ayuda a Edu a escapar de los zombies de The Walking Dead.</p>
+
+      <div class="campo-zombie">
+        <img src="edu-pixel.jpg" class="edu-run" alt="Edu corriendo">
+
+        <div class="zombie z1">🧟</div>
+        <div class="zombie z2">🧟</div>
+        <div class="zombie z3">🧟</div>
+      </div>
+
+      <p id="contador-zombie">🏃 0 / 10 segundos</p>
+
+      <button onclick="iniciarEscape()">🏃 CORRER</button>
+
+      <div id="superviviente" class="oculto tarjeta">
+        <h3>🧟 APOCALIPSIS SUPERADO</h3>
+
+        <p>🌙 <b>Cupón #03 — Noche de chiquis</b></p>
+
+        <p>🎬 Películas • 🍿 Cine • 🛋️ Acurrucarse • 💖 Tiempo de calidad</p>
+
+        <p>⏰ Mínimo 6 horas de anticipación</p>
+
+        <button onclick="siguiente('universo')">Continuar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NIVEL 4 UNIVERSO -->
+  <section id="universo" class="pantalla">
+    <div class="overlay">
+      <h2>🌌 El cielo de Edu</h2>
+
+      <img src="estrellas.png" class="estrellas-img" alt="Mapa estelar de Edu">
+
+      <div class="mensaje-universo tarjeta">
+        <p><b>✨ El universo se veía así el día que llegaste al mundo… y sinceramente tuvo una buena idea.</b></p>
+
+        <p>No es casualidad que hayamos visto <b>3 estrellas fugaces juntos</b> 🌠🌠🌠</p>
+
+        <p><b>Todos tus deseos se harán realidad.</b> 💖</p>
+      </div>
+
+      <div class="tarjeta">
+        <h3>🍝 Cupón #04 — Tu comida favorita</h3>
+        <p>⏰ Avisar <b>un día antes</b> para que el chef Brenda consiga ingredientes 😌👩‍🍳</p>
+      </div>
+
+      <button onclick="siguiente('carta')">💌 Abrir carta final</button>
+    </div>
+  </section>
+
+  <!-- CARTA FINAL -->
+  <section id="carta" class="pantalla nivel-carta">
+    <div class="overlay">
+      <h2>💌 Carta desbloqueada</h2>
+
+      <div class="carta-real">
+        <img src="carta.png" alt="Carta para Edu">
+      </div>
+
+      <div class="final-juego tarjeta">
+        <h3>🎉 MISIÓN COMPLETADA 🎉</h3>
+
+        <p>Edu sobrevivió a Spider-Man, a Cristiano, al apocalipsis zombie y al universo entero…</p>
+
+        <p class="final"><b>💖 Recompensa definitiva desbloqueada: el amor de Brenda ✨</b></p>
+      </div>
+    </div>
+  </section>
+
+ <script src="script.js"></script>
+</body>
+</html>
